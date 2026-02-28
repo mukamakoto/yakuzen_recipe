@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>薬膳レシピ - あなたの体調に合わせたオーダーメイド薬膳</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="smooth-scroll bg-white">
+    <!-- ナビゲーション -->
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50 backdrop-blur-sm bg-white/95">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <a href="#" class="text-2xl font-bold text-gray-900">薬膳レシピ</a>
+                </div>
+                <div class="hidden md:flex space-x-10">
+                    <a href="#mission" class="text-gray-700 hover:text-gray-900 transition text-sm font-medium">Mission</a>
+                    <a href="#service" class="text-gray-700 hover:text-gray-900 transition text-sm font-medium">Service</a>
+                    <a href="#examples" class="text-gray-700 hover:text-gray-900 transition text-sm font-medium">Recipes</a>
+                    <a href="#faq" class="text-gray-700 hover:text-gray-900 transition text-sm font-medium">FAQ</a>
+                </div>
+                <button id="signupBtn" class="bg-gray-900 text-white px-6 py-2.5 rounded text-sm font-medium hover:bg-gray-800 transition">
+                    無料で始める
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ヒーローセクション -->
+    <section class="py-32 px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold text-gray-900 mb-8 leading-tight fade-in">
+                あなたの体調に合わせた<br>
+                オーダーメイド薬膳
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-600 mb-12 max-w-2xl mx-auto leading-relaxed fade-in">
+                中医学の知恵を活かし、個人の体質や体調に最適な薬膳レシピを提案します。<br>
+                毎日の食事で、自然に健康をサポート。
+            </p>
+            <div class="fade-in">
+                <button id="heroSignupBtn" class="bg-gray-900 text-white px-8 py-4 rounded text-base font-medium hover:bg-gray-800 transition">
+                    無料で始める
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Missionセクション -->
+    <section id="mission" class="py-32 px-6 lg:px-8 bg-gray-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="fade-in">
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                        Mission
+                    </h2>
+                    <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-6">
+                        データを用いた<br>
+                        パーソナライズ薬膳の共創
+                    </h3>
+                    <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                        現代人の多様な体調や体質の課題に、中医学の理論とデータサイエンスを融合させたテクノロジーによって、持続可能な健康管理を実現します。一人ひとりに最適な薬膳レシピを提案することで、自然な形で健康をサポートし、より良い生活を実現します。
+                    </p>
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        体質診断と体調データを基に、個人に最適な薬膳レシピを提案すること。つまり、画一的な健康法ではなく、一人ひとりの体質や体調に合わせたオーダーメイドの薬膳を、データによって実現していくことが私たちのMissionです。その実現のために、薬膳の専門家や中医学の研究者と手を取り合って共に取り組んで参ります。
+                    </p>
+                    <div class="mt-8">
+                        <a href="#service" class="text-gray-900 font-medium hover:underline inline-flex items-center">
+                            View details
+                            <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&h=600&fit=crop&q=80" alt="薬膳料理" class="w-full rounded-lg shadow-lg object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviceセクション -->
+    <section id="service" class="py-32 px-6 lg:px-8 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="fade-in order-2 md:order-1">
+                    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&h=600&fit=crop&q=80" alt="体質診断" class="w-full rounded-lg shadow-lg object-cover">
+                </div>
+                <div class="fade-in order-1 md:order-2">
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                        Service
+                    </h2>
+                    <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-6">
+                        体質の全てを可視化し、<br>
+                        健康管理を持続型へ
+                    </h3>
+                    <p class="text-lg text-gray-700 mb-8 leading-relaxed">
+                        体質診断、体調記録、AIによるレシピ提案。これらを統合したプラットフォームによって、個人の体質や体調にまつわる全てのデータ化、可視化によって、最適な薬膳レシピの提案と継続的な健康管理を実現します。
+                    </p>
+                    <div class="space-y-6 mb-8">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center mr-4">
+                                <span class="text-xl">🎯</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-1">体質診断</h4>
+                                <p class="text-gray-600">中医学の理論に基づいた体質タイプの診断</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center mr-4">
+                                <span class="text-xl">📊</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-1">体調記録</h4>
+                                <p class="text-gray-600">日々の体調変化を記録し、データ化</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center mr-4">
+                                <span class="text-xl">🤖</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-1">AIレシピ提案</h4>
+                                <p class="text-gray-600">データに基づいた最適な薬膳レシピの提案</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <a href="#examples" class="text-gray-900 font-medium hover:underline inline-flex items-center">
+                            View details
+                            <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 体調別レシピ例セクション -->
+    <section id="examples" class="py-32 px-6 lg:px-8 bg-gray-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+                    体調別レシピ例
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    あなたの体調に合わせた、具体的なレシピ提案
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg p-8 fade-in hover:shadow-lg transition-shadow">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">疲労回復</h3>
+                    <p class="text-gray-600 mb-4">気を補い、元気を取り戻すレシピ</p>
+                    <ul class="text-sm text-gray-700 space-y-2">
+                        <li>• 人参と鶏肉のスープ</li>
+                        <li>• なつめとクコの実のデザート</li>
+                        <li>• 山薬と豚肉の炒め物</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-lg p-8 fade-in hover:shadow-lg transition-shadow">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">冷え性改善</h3>
+                    <p class="text-gray-600 mb-4">体を温め、血行を促進するレシピ</p>
+                    <ul class="text-sm text-gray-700 space-y-2">
+                        <li>• 生姜と黒糖の紅茶</li>
+                        <li>• 羊肉と根菜の煮込み</li>
+                        <li>• シナモンとくるみのクッキー</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-lg p-8 fade-in hover:shadow-lg transition-shadow">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">ストレス緩和</h3>
+                    <p class="text-gray-600 mb-4">気の流れを整え、リラックスするレシピ</p>
+                    <ul class="text-sm text-gray-700 space-y-2">
+                        <li>• 菊花とクコの実のお茶</li>
+                        <li>• 蓮の実と百合根のスープ</li>
+                        <li>• バラの花茶</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-lg p-8 fade-in hover:shadow-lg transition-shadow">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">免疫力向上</h3>
+                    <p class="text-gray-600 mb-4">体の防御力を高めるレシピ</p>
+                    <ul class="text-sm text-gray-700 space-y-2">
+                        <li>• キノコと鶏肉のスープ</li>
+                        <li>• 大根と生姜のサラダ</li>
+                        <li>• にんにくと豚肉の炒め物</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-lg p-8 fade-in hover:shadow-lg transition-shadow">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">美肌効果</h3>
+                    <p class="text-gray-600 mb-4">肌の潤いとハリを保つレシピ</p>
+                    <ul class="text-sm text-gray-700 space-y-2">
+                        <li>• 白きくらげと梨のスープ</li>
+                        <li>• アーモンドと黒ごまのデザート</li>
+                        <li>• トマトと豆腐のサラダ</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-lg p-8 fade-in hover:shadow-lg transition-shadow">
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">消化促進</h3>
+                    <p class="text-gray-600 mb-4">胃腸の働きを整えるレシピ</p>
+                    <ul class="text-sm text-gray-700 space-y-2">
+                        <li>• 大根と生姜のスープ</li>
+                        <li>• 山薬と米の粥</li>
+                        <li>• 陳皮とハチミツのお茶</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsセクション -->
+    <section class="py-32 px-6 lg:px-8 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex justify-between items-center mb-12 fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900">News</h2>
+                <a href="#" class="text-gray-900 font-medium hover:underline">View all</a>
+            </div>
+            <div class="space-y-8">
+                <div class="border-b border-gray-200 pb-8 fade-in">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                        <div>
+                            <span class="text-sm text-gray-500 mb-2 block">2024.01.15</span>
+                            <span class="text-sm text-gray-500 mb-2 block">Media</span>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">日本経済新聞に薬膳レシピが紹介されました。</h3>
+                        </div>
+                        <a href="#" class="text-gray-900 font-medium hover:underline mt-4 md:mt-0">Read</a>
+                    </div>
+                </div>
+                <div class="border-b border-gray-200 pb-8 fade-in">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                        <div>
+                            <span class="text-sm text-gray-500 mb-2 block">2024.01.10</span>
+                            <span class="text-sm text-gray-500 mb-2 block">Press</span>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">中医学シンポジウムに登壇 - データドリブンな薬膳レシピ提案の未来</h3>
+                        </div>
+                        <a href="#" class="text-gray-900 font-medium hover:underline mt-4 md:mt-0">Read</a>
+                    </div>
+                </div>
+                <div class="border-b border-gray-200 pb-8 fade-in">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                        <div>
+                            <span class="text-sm text-gray-500 mb-2 block">2024.01.05</span>
+                            <span class="text-sm text-gray-500 mb-2 block">Press</span>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">累計10万ユーザー達成 - オーダーメイド薬膳レシピで健康管理の新時代へ</h3>
+                        </div>
+                        <a href="#" class="text-gray-900 font-medium hover:underline mt-4 md:mt-0">Read</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- よくある質問セクション -->
+    <section id="faq" class="py-32 px-6 lg:px-8 bg-gray-50">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+                    よくある質問
+                </h2>
+            </div>
+            <div class="space-y-6">
+                <div class="bg-white rounded-lg p-8 fade-in">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Q. 薬膳は難しい食材を使うの？</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        A. いいえ、スーパーで手に入る一般的な食材を使ったレシピを中心に提案しています。特別な漢方食材を使う場合も、入手方法や代替食材を詳しく説明します。
+                    </p>
+                </div>
+                <div class="bg-white rounded-lg p-8 fade-in">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Q. 料理が苦手でも大丈夫？</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        A. はい、初心者でも作れる簡単なレシピから、上級者向けの本格的なレシピまで、幅広く用意しています。写真付きの詳しい手順説明で、誰でも美味しく作れます。
+                    </p>
+                </div>
+                <div class="bg-white rounded-lg p-8 fade-in">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Q. 体質診断はどのくらい時間がかかる？</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        A. 約5分程度で完了します。簡単な質問に答えるだけで、あなたの体質タイプを診断し、最適なレシピを提案します。
+                    </p>
+                </div>
+                <div class="bg-white rounded-lg p-8 fade-in">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Q. 有料プランはあるの？</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        A. 基本機能は無料でご利用いただけます。より詳しい体質分析や、専門家による個別相談、プレミアムレシピへのアクセスなどは有料プランでご利用いただけます。
+                    </p>
+                </div>
+                <div class="bg-white rounded-lg p-8 fade-in">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Q. アレルギーがある食材は避けられる？</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        A. はい、登録時にアレルギー情報を設定していただければ、その食材を使わないレシピのみを提案します。代替食材の提案も行います。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTAセクション -->
+    <section class="py-32 px-6 lg:px-8 bg-white">
+        <div class="max-w-4xl mx-auto text-center fade-in">
+            <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                今すぐ始めて、体調に合わせた薬膳レシピを手に入れよう
+            </h2>
+            <p class="text-xl text-gray-600 mb-8">
+                初回登録無料。クレジットカードの登録も不要です。
+            </p>
+            <button id="ctaSignupBtn" class="bg-gray-900 text-white px-8 py-4 rounded text-base font-medium hover:bg-gray-800 transition">
+                無料で始める
+            </button>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="bg-gray-900 text-white py-16 px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">薬膳レシピ</h3>
+                    <p class="text-gray-400 text-sm">
+                        あなたの体調に合わせたオーダーメイド薬膳レシピを提案します。
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4 text-sm">Sitemap</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#mission" class="hover:text-white transition">Mission</a></li>
+                        <li><a href="#service" class="hover:text-white transition">Service</a></li>
+                        <li><a href="#examples" class="hover:text-white transition">Recipes</a></li>
+                        <li><a href="#faq" class="hover:text-white transition">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4 text-sm">Support</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-white transition">Contact</a></li>
+                        <li><a href="#" class="hover:text-white transition">Terms and Conditions</a></li>
+                        <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4 text-sm">Address</h4>
+                    <p class="text-gray-400 text-sm">
+                        〒101-0054<br>
+                        東京都千代田区神田錦町3-21-7
+                    </p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2024 薬膳レシピ. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 登録モーダル -->
+    <div id="signupModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
+        <div class="bg-white rounded-lg p-8 max-w-md w-full max-h-[90vh] overflow-y-auto">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-2xl font-bold text-gray-900">無料で始める</h2>
+                <button id="closeModal" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+            </div>
+            <form id="signupForm" class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">お名前</label>
+                    <input type="text" required class="w-full px-4 py-2 border border-gray-300 rounded focus:ring-2 focus:ring-gray-900 focus:border-transparent">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">メールアドレス</label>
+                    <input type="email" required class="w-full px-4 py-2 border border-gray-300 rounded focus:ring-2 focus:ring-gray-900 focus:border-transparent">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">パスワード</label>
+                    <input type="password" required class="w-full px-4 py-2 border border-gray-300 rounded focus:ring-2 focus:ring-gray-900 focus:border-transparent">
+                </div>
+                <div class="flex items-center">
+                    <input type="checkbox" id="terms" required class="mr-2">
+                    <label for="terms" class="text-sm text-gray-600">
+                        <a href="#" class="text-gray-900 hover:underline">利用規約</a>と<a href="#" class="text-gray-900 hover:underline">プライバシーポリシー</a>に同意します
+                    </label>
+                </div>
+                <button type="submit" class="w-full bg-gray-900 text-white px-6 py-3 rounded font-medium hover:bg-gray-800 transition">
+                    登録する
+                </button>
+            </form>
+            <p class="mt-4 text-sm text-center text-gray-600">
+                既にアカウントをお持ちですか？ <a href="#" class="text-gray-900 hover:underline">ログイン</a>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // フェードインアニメーション
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // モーダルの制御
+        const signupModal = document.getElementById('signupModal');
+        const signupBtn = document.getElementById('signupBtn');
+        const heroSignupBtn = document.getElementById('heroSignupBtn');
+        const ctaSignupBtn = document.getElementById('ctaSignupBtn');
+        const closeModal = document.getElementById('closeModal');
+        const signupForm = document.getElementById('signupForm');
+
+        function openModal() {
+            signupModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModalFunc() {
+            signupModal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        signupBtn.addEventListener('click', openModal);
+        heroSignupBtn.addEventListener('click', openModal);
+        ctaSignupBtn.addEventListener('click', openModal);
+        closeModal.addEventListener('click', closeModalFunc);
+
+        signupModal.addEventListener('click', (e) => {
+            if (e.target === signupModal) {
+                closeModalFunc();
+            }
+        });
+
+        signupForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('登録ありがとうございます！実際のサービスでは、ここで登録処理が行われます。');
+            closeModalFunc();
+        });
+
+        // スムーススクロール
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
